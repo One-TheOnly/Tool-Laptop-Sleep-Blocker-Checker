@@ -19,6 +19,3 @@
 | 中文说明 | English Description |
 |----------|---------------------|
 | 检查完成后，可选择「1=重新检查」或「2=退出」，操作简单无门槛。 | After checking, choose `1=Recheck` or `2=Exit`—no technical skills needed. |
-
-
-要不要我帮你写一份**中英文的项目README模板**（包含标题、描述、使用步骤、注意事项），直接复制到GitHub仓库就能用？
